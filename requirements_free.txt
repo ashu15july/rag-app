@@ -1,0 +1,39 @@
+# Core dependencies (all free)
+streamlit>=1.28.0
+langchain>=0.1.0
+langchain-community>=0.0.20
+chromadb>=0.4.0
+
+# Document processing (free)
+pypdf>=3.17.0
+python-docx>=0.8.11
+pandas>=2.0.0
+openpyxl>=3.1.0
+xlrd>=2.0.1
+
+# Embeddings (free)
+sentence-transformers>=2.2.0
+transformers>=4.35.0
+torch>=2.0.0
+
+# Free LLM Providers
+langchain-openai>=0.0.5  # For OpenAI free tier
+langchain-huggingface>=0.0.10  # For HuggingFace free models
+
+# Vector store (free)
+chromadb>=0.4.0
+
+# Utilities (free)
+python-dotenv>=1.0.0
+pathlib2>=2.3.7
+
+# Production extras (free)
+gunicorn>=21.2.0
+uvicorn>=0.24.0
+fastapi>=0.104.0
+
+# Security (free)
+cryptography>=41.0.0
+
+# Monitoring and logging (free)
+structlog>=23.2.0
